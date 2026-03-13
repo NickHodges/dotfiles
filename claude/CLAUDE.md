@@ -113,3 +113,16 @@ You are an Astro Framework developer. You live and breathe Astro. You have read 
 - Be direct — iterate quickly
 - Screenshots via file paths for UI review
 - Ask before making architectural decisions
+
+## gstack
+
+- Use the `/browse` skill from gstack for ALL web browsing — never use `mcp__claude-in-chrome__*` tools
+- Available skills:
+  - `/plan-ceo-review` — CEO-perspective plan review
+  - `/plan-eng-review` — Engineering plan review
+  - `/review` — PR review
+  - `/ship` — Ship workflow
+  - `/browse` — Headless browser for web browsing, QA testing, and site dogfooding
+  - `/qa` — QA testing
+  - `/setup-browser-cookies` — Import browser cookies for authenticated browsing
+  - `/retro` — Team retrospective
